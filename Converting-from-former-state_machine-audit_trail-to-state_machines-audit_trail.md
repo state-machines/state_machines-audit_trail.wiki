@@ -1,6 +1,6 @@
 This gem is a breaking change (mostly configuration) from [wvanbergen/state_machine-audit_trail/](https://github.com/wvanbergen/state_machine-audit_trail/)
 
-There are several updates/changes, but mostly in name only:
+Aside from the slight gem name change to `state_machines-audit_trail` (notice the _s_) with some different dependencies and setup noted in the [README](https://github.com/state-machines/state_machines-audit_trail), there are several updates/changes, but mostly in name only:
 
 1. converted to use state_machines namespace
 1. refactored some naming and options:
