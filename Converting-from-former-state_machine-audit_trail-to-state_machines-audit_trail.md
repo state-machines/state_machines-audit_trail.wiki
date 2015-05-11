@@ -10,4 +10,4 @@ Aside from the slight gem name change to `state_machines-audit_trail` (notice th
     * option - `:context_to_log` is now `:context`
 1. dropped support for all old versions
 1. updated rspec to 3 syntax
-1. added `namespace` field to each `StateTransition` table, using ActiveRecord your schema will need to be modified with an appropriate migration
+1. added `namespace` field to each `StateTransition` table, if using ActiveRecord your schema will need to be modified with an appropriate migration
